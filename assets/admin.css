@@ -1,0 +1,139 @@
+/* ─────────────────────────────────────────────────────────────────────
+   UpFluent Announcement Bar admin: styled on FluentHub's --fui-* tokens, falling back to
+   FluentCart's --fc-* tokens, then fixed values, so the screen looks like
+   the Fluent suite. Dark mode follows FluentHub (body.fluent_theme_dark) and
+   FluentCart (html.dark). See docs/standards/branding.md.
+   ───────────────────────────────────────────────────────────────────── */
+
+.upfluent-ab-app {
+    --upf-bg:          var(--fui-bg, var(--fc-secondary-bg, #f5f7fa));
+    --upf-surface:     var(--fui-surface, var(--fc-primary-bg, #ffffff));
+    --upf-border:      var(--fui-border, var(--fc-primary-border, #e1e4ea));
+    --upf-text:        var(--fui-text, var(--fc-primary-text, #0e121b));
+    --upf-text-soft:   var(--fui-text-soft, var(--fc-secondary-text, #525866));
+    --upf-text-muted:  var(--fui-text-muted, var(--fc-text-muted, #99a0ae));
+    --upf-accent:      var(--fui-accent, #635bff);
+    --upf-accent-soft: rgba(99, 91, 255, 0.10);
+    --upf-shadow:      var(--fui-shadow, 0 0 0 1px rgba(0, 0, 0, 0.02), 0 1px 3px rgba(15, 15, 15, 0.04));
+    --upf-radius:      12px;
+    --upf-radius-sm:   8px;
+
+    margin: 20px 0 40px;
+    color: var(--upf-text);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+body.fluent_theme_dark .upfluent-ab-app,
+html.fluent_theme_dark .upfluent-ab-app,
+html.dark .upfluent-ab-app {
+    --upf-bg:         #11171d;
+    --upf-surface:    #1a222c;
+    --upf-border:     rgba(255, 255, 255, 0.09);
+    --upf-text:       #f0f3f7;
+    --upf-text-soft:  #c3c9d3;
+    --upf-text-muted: #8a93a1;
+}
+
+.upfluent-ab-app .upf-header h1 { margin: 0 0 4px; font-size: 22px; font-weight: 600; color: var(--upf-text); }
+.upfluent-ab-app .upf-subtitle { margin: 0 0 20px; color: var(--upf-text-soft); }
+.upfluent-ab-app .upf-help { color: var(--upf-text-soft); margin: 0; }
+
+.upfluent-ab-app .upf-card {
+    background: var(--upf-surface);
+    border: 1px solid var(--upf-border);
+    border-radius: var(--upf-radius);
+    box-shadow: var(--upf-shadow);
+    margin: 0 0 16px;
+}
+.upfluent-ab-app .upf-card-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 20px; border-bottom: 1px solid var(--upf-border); }
+.upfluent-ab-app .upf-card-title { margin: 0; font-size: 15px; font-weight: 600; color: var(--upf-text); }
+.upfluent-ab-app .upf-card-body { padding: 16px 20px; }
+.upfluent-ab-app .upf-steps { margin: 0; padding-left: 20px; }
+.upfluent-ab-app .upf-steps li { margin: 0 0 6px; }
+
+
+/* Form pieces */
+.upfluent-ab-app .upf-stack > * + * { margin-top: 14px; }
+.upfluent-ab-app .upf-inline { display: inline; margin-left: 8px; }
+.upfluent-ab-app .upf-empty { margin: 0; padding: 16px; border: 1px dashed var(--upf-border); border-radius: var(--upf-radius-sm); color: var(--upf-text-soft); }
+.upfluent-ab-app .upf-field > span { display: block; margin-bottom: 4px; font-size: 13px; font-weight: 500; color: var(--upf-text-soft); }
+.upfluent-ab-app .upf-field { display: block; flex: 1 1 220px; min-width: 0; }
+.upfluent-ab-app .upf-speed { flex: 1 1 260px; max-width: 360px; }
+.upfluent-ab-app .upf-range { display: flex; align-items: center; gap: 8px; min-height: 38px; }
+.upfluent-ab-app .upf-range input { flex: 1; }
+.upfluent-ab-app .upf-field input[type="text"],
+.upfluent-ab-app .upf-field input[type="url"],
+.upfluent-ab-app .upf-field input[type="number"],
+.upfluent-ab-app .upf-field input[type="datetime-local"],
+.upfluent-ab-app .upf-field textarea,
+.upfluent-ab-app .upf-field select {
+    width: 100%; max-width: none; min-height: 36px; padding: 0 10px; border: 1px solid var(--upf-border);
+    border-radius: var(--upf-radius-sm); background-color: var(--upf-surface); color: var(--upf-text);
+}
+.upfluent-ab-app .upf-grid3 { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
+.upfluent-ab-app .upf-checks { display: flex; flex-wrap: wrap; gap: 8px 0; }
+.upfluent-ab-app .upf-check { display: inline-flex; align-items: center; gap: 6px; margin-right: 18px; color: var(--upf-text); }
+.upfluent-ab-app .upf-toggle { display: flex; gap: 10px; align-items: flex-start; }
+.upfluent-ab-app .upf-toggle input { margin-top: 3px; }
+.upfluent-ab-app .upf-toggle strong { display: block; font-weight: 600; color: var(--upf-text); }
+.upfluent-ab-app .upf-toggle small { display: block; font-size: 13px; color: var(--upf-text-soft); }
+
+.upfluent-ab-app .upf-rule { padding: 14px; margin-bottom: 10px; border: 1px solid var(--upf-border); border-radius: var(--upf-radius-sm); }
+.upfluent-ab-app .upf-rule-main { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; }
+.upfluent-ab-app .upf-rule-actions { display: flex; align-items: center; gap: 8px; min-height: 36px; margin-top: 22px; }
+.upfluent-ab-app .upf-link-danger { padding: 0; border: 0; background: none; color: #d63638; cursor: pointer; text-decoration: underline; }
+
+.upfluent-ab-app .upf-colors { display: flex; flex-wrap: wrap; gap: 18px; }
+.upfluent-ab-app .upf-color { display: inline-flex; align-items: center; gap: 8px; color: var(--upf-text); }
+.upfluent-ab-app .upf-color input { width: 34px; height: 34px; padding: 2px; border: 1px solid var(--upf-border); border-radius: var(--upf-radius-sm); background: var(--upf-surface); }
+.upfluent-ab-app .upf-preview { padding: 16px 0; overflow: hidden; border-radius: 0 0 var(--upf-radius) var(--upf-radius); }
+.upfluent-ab-app .upf-preview .upf-empty { margin: 0 20px; }
+
+.upfluent-ab-app .upf-state { margin-left: 6px; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; vertical-align: middle; }
+.upfluent-ab-app .upf-state-on { background: #dcf5e7; color: #0a6b45; }
+.upfluent-ab-app .upf-state-soon { background: #e4e9ff; color: #3538a5; }
+.upfluent-ab-app .upf-state-off { background: var(--upf-border); color: var(--upf-text-soft); }
+.upfluent-ab-app .upf-notice { margin-bottom: 16px; padding: 10px 14px; border-radius: var(--upf-radius-sm); border: 1px solid; }
+.upfluent-ab-app .upf-notice-ok { background: #edfaf3; border-color: #9bdbbb; color: #0a6b45; }
+.upfluent-ab-app .upf-notice-err { background: #fdf0f0; border-color: #f0a8a8; color: #a01c1c; }
+.upfluent-ab-app .upf-savebar { position: sticky; bottom: 0; display: flex; align-items: center; gap: 12px; padding: 12px 0; background: var(--body-bg, #f0f0f1); }
+.fluent_theme_dark .upfluent-ab-app .upf-savebar,
+html.dark .upfluent-ab-app .upf-savebar { background: var(--body-bg-dark, #11171d); }
+
+.upfluent-ab-app input,
+.upfluent-ab-app select { box-sizing: border-box; max-width: 100%; }
+
+.upfluent-ab-app .upf-field > label > span { display: block; margin-bottom: 4px; font-size: 13px; font-weight: 500; color: var(--upf-text-soft); }
+.upfluent-ab-app .upf-check-sub { margin-top: 6px; font-size: 13px; }
+
+/* List of announcements */
+.upfluent-ab-app .upf-header-row { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 0 20px; margin-bottom: 20px; }
+.upfluent-ab-app .upf-header-row > div { flex: 1 1 320px; }
+.upfluent-ab-app .upf-header-row .upf-subtitle { margin-bottom: 12px; }
+.upfluent-ab-app .upf-list { margin: 0; padding: 0; list-style: none; }
+.upfluent-ab-app .upf-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 0; padding: 14px 20px; }
+.upfluent-ab-app .upf-row + .upf-row { border-top: 1px solid var(--upf-border); }
+.upfluent-ab-app .upf-row-main { flex: 1 1 260px; min-width: 0; }
+.upfluent-ab-app .upf-row-main .upf-help { margin-top: 3px; font-size: 13px; }
+.upfluent-ab-app .upf-row-title { padding: 0; border: 0; background: none; color: var(--upf-text); font-size: 14px; font-weight: 600; text-align: left; overflow-wrap: anywhere; cursor: pointer; }
+.upfluent-ab-app .upf-row-title:hover { color: var(--upf-accent); }
+.upfluent-ab-app .upf-row-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.upfluent-ab-app .upf-swatch { display: inline-block; width: 11px; height: 11px; margin-right: 6px; border: 1px solid var(--upf-border); border-radius: 3px; vertical-align: -1px; }
+.upfluent-ab-app input.upf-switch[type="checkbox"] { appearance: none; flex: none; position: relative; width: 36px; height: 20px; min-width: 0; margin: 0; border: 0; border-radius: 999px; background: var(--upf-text-muted); box-shadow: none; cursor: pointer; }
+.upfluent-ab-app input.upf-switch[type="checkbox"]::before { content: "" !important; position: absolute; top: 2px; left: 2px; float: none; width: 16px; height: 16px; margin: 0; border-radius: 50%; background: #fff; transform: none; transition: left 0.15s; }
+.upfluent-ab-app input.upf-switch[type="checkbox"]:checked { background: #17a366; }
+.upfluent-ab-app input.upf-switch[type="checkbox"]:checked::before { left: 18px; }
+.upfluent-ab-app input.upf-switch[type="checkbox"]:focus-visible { outline: 2px solid var(--upf-accent); outline-offset: 2px; }
+
+/* Editor */
+.upfluent-ab-app .upf-back { margin: 0 0 8px; padding: 0; border: 0; background: none; color: var(--upf-accent); font-size: 13px; cursor: pointer; }
+.upfluent-ab-app .upf-preview-card { margin-top: 16px; position: sticky; top: var(--wp-admin--admin-bar--height, 32px); z-index: 5; }
+.upfluent-ab-app .upf-choices { flex: 1 1 220px; min-width: 0; margin: 0; padding: 0; border: 0; }
+.upfluent-ab-app .upf-choices legend { margin-bottom: 4px; padding: 0; font-size: 13px; font-weight: 500; color: var(--upf-text-soft); }
+.upfluent-ab-app .upf-choices > div { display: grid; gap: 6px; max-height: 180px; padding: 10px; overflow: auto; border: 1px solid var(--upf-border); border-radius: var(--upf-radius-sm); }
+@media (max-width: 782px) {
+    /* The admin bar scrolls away on phones. */
+    .upfluent-ab-app .upf-preview-card { top: 0; }
+}
+.upfluent-ab-app .upf-row-main .upf-warn { color: #a01c1c; }

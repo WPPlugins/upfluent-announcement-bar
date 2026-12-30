@@ -1,0 +1,136 @@
+/* UpFluent Announcement Bar: the bar on the site. Still by default;
+   bar.js adds .is-scrolling when the messages should move across the screen. */
+.upfluent-ab {
+    --upfluent-ab-background: #a8322a;
+    --upfluent-ab-text: #ffffff;
+    --upfluent-ab-gap: 48px;
+    position: relative;
+    box-sizing: border-box;
+    width: 100%;
+    background: var(--upfluent-ab-background);
+    color: var(--upfluent-ab-text);
+    font-size: 14px;
+    line-height: 1.4;
+    letter-spacing: 0.04em;
+}
+.upfluent-ab[hidden] { display: none; }
+/* Set by bar.js when the theme's header is fixed to the top: the bar stays there with it,
+   and .upfluent-ab-space keeps its place in the page. */
+.upfluent-ab.is-pinned {
+    position: fixed;
+    top: var(--upfluent-ab-top, 0px);
+    right: 0;
+    left: 0;
+    z-index: var(--upfluent-ab-layer, 1000);
+}
+.upfluent-ab-space[hidden] { display: none; }
+.upfluent-ab--small { font-size: 12px; }
+.upfluent-ab--large { font-size: 16px; }
+.upfluent-ab--upper { text-transform: uppercase; }
+
+.upfluent-ab-view { overflow: hidden; padding: 0.75em 0; }
+.upfluent-ab-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-align: center;
+}
+.upfluent-ab-item { margin: 0; padding: 0 calc(var(--upfluent-ab-gap) / 2); }
+.upfluent-ab-item a { color: inherit; text-decoration: underline; text-underline-offset: 0.2em; }
+.upfluent-ab-item a:hover,
+.upfluent-ab-item a:focus { color: inherit; text-decoration-thickness: 2px; }
+.upfluent-ab-item a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+
+/* Scrolling: the track holds the list several times side by side and slides
+   left by exactly one list width, so the loop has no seam. */
+.upfluent-ab.is-scrolling .upfluent-ab-track {
+    display: flex;
+    width: max-content;
+    animation: upfluent-ab-scroll var(--upfluent-ab-duration, 20s) linear infinite;
+    will-change: transform;
+}
+.upfluent-ab.is-scrolling .upfluent-ab-group { flex: 0 0 auto; flex-wrap: nowrap; white-space: nowrap; }
+/* Pauses under the pointer and for keyboard focus, so a link can be read and clicked.
+   Not on touch screens, where "hover" would stick after a tap. */
+.upfluent-ab.is-scrolling .upfluent-ab-view:focus-within .upfluent-ab-track { animation-play-state: paused; }
+/* A link reached with the keyboard: the messages stop at their start and bar.js brings the link into view. */
+.upfluent-ab.is-scrolling .upfluent-ab-view.is-held .upfluent-ab-track { animation: none; }
+@media (hover: hover) {
+    .upfluent-ab.is-scrolling .upfluent-ab-view:hover .upfluent-ab-track { animation-play-state: paused; }
+}
+@keyframes upfluent-ab-scroll {
+    to { transform: translateX(calc(-1 * var(--upfluent-ab-shift, 0px))); }
+}
+
+/* Countdown, coupon and button: they stay still beside the messages, and go
+   on a line of their own when there is no room (phones). */
+.upfluent-ab--extras { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; }
+.upfluent-ab--extras .upfluent-ab-view { flex: 0 1 auto; min-width: 0; max-width: 100%; }
+.upfluent-ab--extras.is-scrolling .upfluent-ab-view { flex: 1 1 0; }
+.upfluent-ab-extras { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.4em 1.25em; box-sizing: border-box; max-width: 100%; padding: 0.4em 1.25em; }
+.upfluent-ab-view[hidden], .upfluent-ab-countdown[hidden], .upfluent-ab-item[hidden] { display: none; }
+.upfluent-ab-countdown, .upfluent-ab-coupon { white-space: nowrap; }
+.upfluent-ab-time { font-weight: 700; font-variant-numeric: tabular-nums; }
+.upfluent-ab .upfluent-ab-code {
+    margin: 0;
+    padding: 0.2em 0.7em;
+    border: 1px dashed currentColor;
+    border-radius: 4px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-weight: 700;
+    letter-spacing: inherit;
+    text-align: center;
+    text-transform: none;
+    cursor: pointer;
+}
+.upfluent-ab .upfluent-ab-code:hover { background: rgba(127, 127, 127, 0.25); }
+.upfluent-ab .upfluent-ab-code:focus-visible,
+.upfluent-ab .upfluent-ab-button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.upfluent-ab-said { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.upfluent-ab .upfluent-ab-button { padding: 0.35em 1em; border-radius: 4px; font-weight: 700; text-decoration: none; }
+.upfluent-ab .upfluent-ab-button:hover { filter: brightness(0.92); }
+
+/* Free shipping: a line under the text that fills up with the cart. */
+.upfluent-ab--waiting { display: none; }
+.upfluent-ab-progress { display: none; position: absolute; bottom: 7px; left: 50%; width: min(300px, 60%); height: 4px; overflow: hidden; border-radius: 2px; background: rgba(127, 127, 127, 0.5); transform: translateX(-50%); }
+.upfluent-ab.has-progress { padding-bottom: 8px; }
+.upfluent-ab.has-progress .upfluent-ab-progress { display: block; }
+.upfluent-ab-progress i { display: block; height: 100%; background: currentColor; transition: width 0.4s ease; }
+@media (prefers-reduced-motion: reduce) { .upfluent-ab-progress i { transition: none; } }
+
+/* Close button: sits over the right end of the bar on its own patch of the bar colour. */
+.upfluent-ab-dismiss {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 2.75em;
+    padding: 0;
+    border: 0;
+    background: var(--upfluent-ab-background);
+    color: inherit;
+    font: inherit;
+    font-size: 1.4em;
+    line-height: 1;
+    cursor: pointer;
+}
+.upfluent-ab-dismiss:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
+/* Still bar: keep the centred text clear of the button on both sides. */
+.upfluent-ab--closable:not(.is-scrolling) .upfluent-ab-view { padding-left: 3.5em; padding-right: 3.5em; }
+/* The view already keeps the left side clear; beside the extras the bar does it for both. */
+.upfluent-ab--closable.upfluent-ab--extras { padding-right: 3.5em; }
+.upfluent-ab--closable.upfluent-ab--extras:not(.is-scrolling) { padding-left: 3.5em; }
+.upfluent-ab--closable.upfluent-ab--extras .upfluent-ab-view { padding-left: 0; padding-right: 0; }
+@media (max-width: 767px) {
+    .upfluent-ab--extras.is-scrolling .upfluent-ab-view,
+    .upfluent-ab--extras .upfluent-ab-view { flex: 1 1 100%; padding-bottom: 0.2em; }
+    .upfluent-ab-extras { gap: 0.5em 0.9em; padding: 0.2em 0 0.75em; font-size: 0.9em; }
+    .upfluent-ab--closable.upfluent-ab--extras:not(.is-scrolling) { padding-left: 2.8em; padding-right: 2.8em; }
+    .upfluent-ab--extras .upfluent-ab-dismiss { width: 2em; }
+}

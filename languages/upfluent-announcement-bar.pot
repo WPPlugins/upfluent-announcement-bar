@@ -1,0 +1,812 @@
+# Copyright (C) 2026 upfluent.io
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-24T21:36:58+00:00\n"
+"Project-Id-Version: UpFluent Announcement Bar – Notification Bar, Countdown & Coupon Banner 0.3.2\n"
+"Report-Msgid-Bugs-To: https://upfluent.io/support/\n"
+"X-Domain: upfluent-announcement-bar\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: upfluent-announcement-bar.php:3
+msgid "UpFluent Announcement Bar – Notification Bar, Countdown & Coupon Banner"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: upfluent-announcement-bar.php:4
+msgid "https://upfluent.io/announcement-bar-for-fluentcart/"
+msgstr ""
+
+#. Description of the plugin
+#: upfluent-announcement-bar.php:5
+msgid "An announcement bar and notification bar for the top of any WordPress site. Schedule announcements, choose who sees them, add a countdown timer, coupon banner or button."
+msgstr ""
+
+#. Author of the plugin
+#: upfluent-announcement-bar.php:7
+msgid "upfluent.io"
+msgstr ""
+
+#. Author URI of the plugin
+#: upfluent-announcement-bar.php:8
+msgid "https://upfluent.io/"
+msgstr ""
+
+#: includes/AdminMenu.php:34
+msgid "UpFluent Announcement Bar"
+msgstr ""
+
+#: includes/AdminMenu.php:35
+#: assets/admin.js:200
+msgid "Announcement Bar"
+msgstr ""
+
+#: includes/AdminMenu.php:49
+msgid "You do not have permission to change these settings."
+msgstr ""
+
+#: includes/Bar.php:120
+msgid "Announcements"
+msgstr ""
+
+#: includes/Bar.php:132
+msgid "Close announcements"
+msgstr ""
+
+#: includes/Bar.php:158
+msgid "d"
+msgstr ""
+
+#. translators: %s: a coupon code
+#: includes/Bar.php:170
+#, php-format
+msgid "Copy the code %s"
+msgstr ""
+
+#: includes/Bar.php:174
+msgid "Copied!"
+msgstr ""
+
+#: includes/PromoCard.php:57
+msgid "From UpFluent"
+msgstr ""
+
+#: includes/PromoCard.php:59
+msgid "Deal"
+msgstr ""
+
+#: includes/PromoCard.php:61
+msgid "Sponsored"
+msgstr ""
+
+#: includes/PromoCard.php:79
+msgid "Offers keep this plugin free."
+msgstr ""
+
+#: includes/PromoCard.php:98
+msgid "days"
+msgstr ""
+
+#: includes/PromoCard.php:100
+msgid "hours"
+msgstr ""
+
+#: includes/PromoCard.php:101
+msgid "min"
+msgstr ""
+
+#: includes/PromoCard.php:103
+#: includes/Settings.php:68
+msgid "Ends in"
+msgstr ""
+
+#: includes/Rest.php:43
+msgid "Nothing was saved: the list of announcements is missing."
+msgstr ""
+
+#: includes/Settings.php:65
+msgid "Use code"
+msgstr ""
+
+#: includes/Settings.php:73
+msgid "Free shipping on orders over {threshold}"
+msgstr ""
+
+#: includes/Settings.php:74
+msgid "You are {remaining} away from free shipping"
+msgstr ""
+
+#: includes/Settings.php:75
+msgid "Your order ships free!"
+msgstr ""
+
+#: includes/Settings.php:107
+msgid "My announcement"
+msgstr ""
+
+#: includes/SupportCard.php:39
+msgid "Support the developer"
+msgstr ""
+
+#: includes/SupportCard.php:40
+msgid "This plugin is free, with every feature. If it saves you time, a donation of any amount helps us keep building it."
+msgstr ""
+
+#: includes/SupportCard.php:41
+msgid "Donate"
+msgstr ""
+
+#: includes/SupportCard.php:42
+msgid "Opens upfluent.io. Any amount, no account needed."
+msgstr ""
+
+#: includes/UpdatesCard.php:39
+msgid "New free plugins, in your inbox"
+msgstr ""
+
+#: includes/UpdatesCard.php:40
+msgid "We make free WordPress plugins. Get one short email when a new plugin or a big update ships."
+msgstr ""
+
+#: includes/UpdatesCard.php:41
+msgid "Get updates"
+msgstr ""
+
+#: includes/UpdatesCard.php:42
+msgid "Opens upfluent.io. Unsubscribe any time."
+msgstr ""
+
+#: upfluent-announcement-bar.php:66
+msgid "Support"
+msgstr ""
+
+#: upfluent-announcement-bar.php:74
+msgid "Settings"
+msgstr ""
+
+#: assets/admin.js:27
+msgid "Home page"
+msgstr ""
+
+#: assets/admin.js:28
+msgid "Shop and product categories"
+msgstr ""
+
+#: assets/admin.js:29
+msgid "Product pages"
+msgstr ""
+
+#: assets/admin.js:30
+msgid "Cart page"
+msgstr ""
+
+#: assets/admin.js:31
+msgid "Checkout page"
+msgstr ""
+
+#: assets/admin.js:32
+msgid "Blog and posts"
+msgstr ""
+
+#: assets/admin.js:33
+msgid "All other pages"
+msgstr ""
+
+#: assets/admin.js:55
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: assets/admin.js:109
+msgid "Welcome to UpFluent Announcement Bar"
+msgstr ""
+
+#: assets/admin.js:110
+msgid "Dismiss"
+msgstr ""
+
+#: assets/admin.js:113
+msgid "Add an announcement and type your message. More than one message scrolls across the bar."
+msgstr ""
+
+#: assets/admin.js:114
+msgid "Pick your colours, and choose when it shows and who sees it."
+msgstr ""
+
+#: assets/admin.js:115
+msgid "Switch it on and save. It shows at the top of your site."
+msgstr ""
+
+#: assets/admin.js:129
+msgid "Off"
+msgstr ""
+
+#: assets/admin.js:130
+msgid "Ended"
+msgstr ""
+
+#: assets/admin.js:131
+msgid "Scheduled"
+msgstr ""
+
+#: assets/admin.js:132
+msgid "On"
+msgstr ""
+
+#. translators: %s: a date and time
+#: assets/admin.js:138
+#, js-format
+msgid "From %s"
+msgstr ""
+
+#. translators: %s: a date and time
+#: assets/admin.js:140
+#, js-format
+msgid "until %s"
+msgstr ""
+
+#: assets/admin.js:141
+msgid "Always"
+msgstr ""
+
+#: assets/admin.js:147
+msgid "logged in"
+msgstr ""
+
+#: assets/admin.js:147
+msgid "logged out"
+msgstr ""
+
+#: assets/admin.js:148
+msgid "new visitors"
+msgstr ""
+
+#: assets/admin.js:148
+msgid "returning visitors"
+msgstr ""
+
+#: assets/admin.js:149
+msgid "on a phone"
+msgstr ""
+
+#: assets/admin.js:149
+msgid "on a computer or tablet"
+msgstr ""
+
+#. translators: %s: the name of a campaign
+#: assets/admin.js:151
+#, js-format
+msgid "from campaign “%s”"
+msgstr ""
+
+#: assets/admin.js:152
+msgid "with some FluentCRM tags or lists"
+msgstr ""
+
+#: assets/admin.js:152
+msgid "without some FluentCRM tags or lists"
+msgstr ""
+
+#: assets/admin.js:152
+msgid "nobody: FluentCRM is not active"
+msgstr ""
+
+#: assets/admin.js:154
+#: assets/admin.js:162
+#: assets/admin.js:325
+#: assets/admin.js:337
+#: assets/admin.js:338
+msgid "Everyone"
+msgstr ""
+
+#: assets/admin.js:167
+msgid "Untitled announcement"
+msgstr ""
+
+#. translators: %s: the name of an announcement
+#: assets/admin.js:177
+#, js-format
+msgid "Show “%s” on the site"
+msgstr ""
+
+#. translators: %s: the name of another announcement
+#: assets/admin.js:184
+#, js-format
+msgid "Never shows: “%s” above it is for everyone. Move this one up."
+msgstr ""
+
+#: assets/admin.js:187
+#: assets/admin.js:227
+msgid "Move up"
+msgstr ""
+
+#: assets/admin.js:188
+#: assets/admin.js:228
+msgid "Move down"
+msgstr ""
+
+#: assets/admin.js:189
+msgid "Edit"
+msgstr ""
+
+#: assets/admin.js:190
+msgid "Duplicate"
+msgstr ""
+
+#: assets/admin.js:191
+msgid "Delete"
+msgstr ""
+
+#: assets/admin.js:201
+msgid "One announcement shows at a time: the first in this list that is on, on schedule and meant for the visitor."
+msgstr ""
+
+#: assets/admin.js:202
+msgid "Add an announcement"
+msgstr ""
+
+#: assets/admin.js:208
+msgid "No announcements yet. Add one to get started."
+msgstr ""
+
+#. translators: %d: the most announcements the list holds
+#: assets/admin.js:209
+#, js-format
+msgid "The list holds up to %d announcements."
+msgstr ""
+
+#: assets/admin.js:210
+msgid "Put announcements for some visitors above the one for everyone, or nobody will see them."
+msgstr ""
+
+#: assets/admin.js:219
+msgid "Message"
+msgstr ""
+
+#: assets/admin.js:222
+msgid "Link: where a click on this message goes (optional)"
+msgstr ""
+
+#: assets/admin.js:223
+msgid "Paste a page address, starting with https://"
+msgstr ""
+
+#: assets/admin.js:224
+msgid "Open the link in a new tab"
+msgstr ""
+
+#: assets/admin.js:229
+msgid "Remove"
+msgstr ""
+
+#: assets/admin.js:237
+msgid "Messages"
+msgstr ""
+
+#: assets/admin.js:238
+msgid "One message sits still in the middle of the bar. Two or more scroll across the screen, one after the other."
+msgstr ""
+
+#: assets/admin.js:240
+msgid "Add a message"
+msgstr ""
+
+#. translators: %d: the most messages the bar holds
+#: assets/admin.js:241
+#, js-format
+msgid "The bar holds up to %d messages."
+msgstr ""
+
+#: assets/admin.js:245
+msgid "Button and coupon"
+msgstr ""
+
+#: assets/admin.js:247
+msgid "Button text"
+msgstr ""
+
+#: assets/admin.js:247
+msgid "Shop now"
+msgstr ""
+
+#: assets/admin.js:248
+msgid "Button link"
+msgstr ""
+
+#: assets/admin.js:250
+msgid "Button colour"
+msgstr ""
+
+#: assets/admin.js:250
+msgid "Button text colour"
+msgstr ""
+
+#: assets/admin.js:251
+msgid "Open in a new tab"
+msgstr ""
+
+#: assets/admin.js:253
+msgid "Coupon code"
+msgstr ""
+
+#: assets/admin.js:254
+msgid "Text before the code"
+msgstr ""
+
+#: assets/admin.js:256
+msgid "Visitors copy the code with one click. Create the coupon in your store first: the bar only shows the code."
+msgstr ""
+
+#: assets/admin.js:262
+msgid "Text before the time"
+msgstr ""
+
+#: assets/admin.js:263
+msgid "When the time is up, say (empty: the bar goes away)"
+msgstr ""
+
+#: assets/admin.js:264
+msgid "Countdown"
+msgstr ""
+
+#: assets/admin.js:265
+msgid "Count down"
+msgstr ""
+
+#: assets/admin.js:266
+msgid "No countdown"
+msgstr ""
+
+#: assets/admin.js:267
+msgid "To a date and time, the same for everyone"
+msgstr ""
+
+#: assets/admin.js:268
+msgid "A number of minutes for each visitor"
+msgstr ""
+
+#: assets/admin.js:270
+msgid "Ends on"
+msgstr ""
+
+#: assets/admin.js:271
+msgid "Minutes"
+msgstr ""
+
+#: assets/admin.js:272
+msgid "Starts when a visitor first sees the bar, and does not start again for them. Use it only for an offer that really ends then."
+msgstr ""
+
+#: assets/admin.js:280
+msgid "Leave empty to use the amount from your store: your rules in UpFluent Free Shipping Bar, or the Free shipping method in WooCommerce."
+msgstr ""
+
+#: assets/admin.js:281
+msgid "Leave empty to use the Free shipping method in WooCommerce."
+msgstr ""
+
+#: assets/admin.js:282
+msgid "Type the order amount your store gives free shipping from. The bar only shows it: the checkout has to give it too."
+msgstr ""
+
+#: assets/admin.js:283
+msgid "Free shipping progress"
+msgstr ""
+
+#: assets/admin.js:284
+msgid "Show how far the cart is from free shipping"
+msgstr ""
+
+#: assets/admin.js:284
+msgid "Adds a message that follows the visitor’s cart, and a line that fills up."
+msgstr ""
+
+#: assets/admin.js:286
+msgid "Free shipping from"
+msgstr ""
+
+#: assets/admin.js:286
+msgid "From your store"
+msgstr ""
+
+#: assets/admin.js:288
+msgid "Empty cart"
+msgstr ""
+
+#: assets/admin.js:289
+msgid "Not there yet"
+msgstr ""
+
+#: assets/admin.js:290
+msgid "Reached"
+msgstr ""
+
+#: assets/admin.js:291
+msgid "{threshold} is the amount needed and {remaining} what is still missing."
+msgstr ""
+
+#. translators: %s: a timezone, such as America/New_York
+#: assets/admin.js:295
+#, js-format
+msgid "In your site’s timezone (%s)."
+msgstr ""
+
+#: assets/admin.js:298
+msgid "When it shows"
+msgstr ""
+
+#: assets/admin.js:300
+msgid "Start (empty: right away)"
+msgstr ""
+
+#: assets/admin.js:301
+msgid "End (empty: until you switch it off)"
+msgstr ""
+
+#: assets/admin.js:307
+msgid "Where it shows"
+msgstr ""
+
+#: assets/admin.js:308
+msgid "Show it on"
+msgstr ""
+
+#: assets/admin.js:308
+msgid "Kinds of pages"
+msgstr ""
+
+#: assets/admin.js:308
+msgid "Only the pages I list"
+msgstr ""
+
+#: assets/admin.js:310
+msgid "Page addresses, one per line"
+msgstr ""
+
+#: assets/admin.js:312
+msgid "Never on these addresses, one per line (optional)"
+msgstr ""
+
+#: assets/admin.js:313
+msgid "Paste a full address or only the part after your domain. A * stands for anything: /sale/* is every page under /sale/."
+msgstr ""
+
+#: assets/admin.js:318
+msgid "With FluentCRM active, you can also choose by its tags and lists."
+msgstr ""
+
+#: assets/admin.js:322
+msgid "None yet."
+msgstr ""
+
+#: assets/admin.js:324
+msgid "FluentCRM contacts"
+msgstr ""
+
+#: assets/admin.js:326
+msgid "Only contacts with one of these tags or lists"
+msgstr ""
+
+#: assets/admin.js:327
+msgid "Everyone except contacts with one of these"
+msgstr ""
+
+#: assets/admin.js:330
+msgid "Tags"
+msgstr ""
+
+#: assets/admin.js:330
+msgid "Lists"
+msgstr ""
+
+#: assets/admin.js:330
+msgid "FluentCRM is not active, so nobody sees this announcement."
+msgstr ""
+
+#: assets/admin.js:331
+msgid "FluentCRM recognises visitors who are logged in, or who came from a link in one of your emails. Everyone else counts as having no tags or lists."
+msgstr ""
+
+#: assets/admin.js:335
+msgid "Who sees it"
+msgstr ""
+
+#: assets/admin.js:337
+msgid "Logged in"
+msgstr ""
+
+#: assets/admin.js:337
+msgid "Only logged in"
+msgstr ""
+
+#: assets/admin.js:337
+msgid "Only logged out"
+msgstr ""
+
+#: assets/admin.js:338
+msgid "Visits"
+msgstr ""
+
+#: assets/admin.js:338
+msgid "First visit"
+msgstr ""
+
+#: assets/admin.js:338
+msgid "Been here before"
+msgstr ""
+
+#: assets/admin.js:339
+msgid "Screen"
+msgstr ""
+
+#: assets/admin.js:339
+msgid "Every screen"
+msgstr ""
+
+#: assets/admin.js:339
+msgid "Phones"
+msgstr ""
+
+#: assets/admin.js:339
+msgid "Computers and tablets"
+msgstr ""
+
+#: assets/admin.js:341
+msgid "“Been here before” counts from the day you first use a visits rule: earlier visits were not noted."
+msgstr ""
+
+#: assets/admin.js:342
+msgid "Came from a campaign link (optional)"
+msgstr ""
+
+#: assets/admin.js:343
+msgid "A word from the link you shared: the value of its utm_campaign, utm_source or another utm_ part."
+msgstr ""
+
+#: assets/admin.js:345
+msgid "A visitor has to match everything you set here."
+msgstr ""
+
+#. translators: %d: scroll speed from 1 (slowest) to 10 (fastest)
+#: assets/admin.js:349
+#, js-format
+msgid "%d of 10"
+msgstr ""
+
+#: assets/admin.js:352
+msgid "Look and movement"
+msgstr ""
+
+#: assets/admin.js:353
+msgid "Bar colour"
+msgstr ""
+
+#: assets/admin.js:353
+msgid "Text colour"
+msgstr ""
+
+#: assets/admin.js:355
+msgid "Text size"
+msgstr ""
+
+#: assets/admin.js:355
+msgid "Small"
+msgstr ""
+
+#: assets/admin.js:355
+msgid "Medium"
+msgstr ""
+
+#: assets/admin.js:355
+msgid "Large"
+msgstr ""
+
+#: assets/admin.js:356
+msgid "Scroll speed"
+msgstr ""
+
+#: assets/admin.js:357
+msgid "Slower"
+msgstr ""
+
+#: assets/admin.js:359
+msgid "Faster"
+msgstr ""
+
+#: assets/admin.js:361
+msgid "Capital letters"
+msgstr ""
+
+#: assets/admin.js:361
+msgid "Shows every message in capitals, whatever way you typed it."
+msgstr ""
+
+#: assets/admin.js:362
+msgid "Scroll a single message too"
+msgstr ""
+
+#: assets/admin.js:362
+msgid "Off: one message sits still. On: it moves across the bar like several would."
+msgstr ""
+
+#: assets/admin.js:363
+msgid "Let visitors close the bar"
+msgstr ""
+
+#: assets/admin.js:363
+msgid "Adds a close button. It stays closed for that visitor until you change what the bar says; the next announcement in the list that fits takes its place."
+msgstr ""
+
+#: assets/admin.js:369
+msgid "All announcements"
+msgstr ""
+
+#: assets/admin.js:370
+msgid "Edit announcement"
+msgstr ""
+
+#: assets/admin.js:370
+msgid "New announcement"
+msgstr ""
+
+#: assets/admin.js:373
+msgid "Preview"
+msgstr ""
+
+#: assets/admin.js:375
+msgid "Announcement"
+msgstr ""
+
+#: assets/admin.js:376
+msgid "Show it on my site"
+msgstr ""
+
+#: assets/admin.js:376
+msgid "Off: it does not show. Everything you typed is kept."
+msgstr ""
+
+#: assets/admin.js:377
+msgid "Name, only for you (optional)"
+msgstr ""
+
+#: assets/admin.js:387
+msgid "Save changes"
+msgstr ""
+
+#: assets/admin.js:397
+msgid "Your bar appears here once it has a message."
+msgstr ""
+
+#: assets/admin.js:413
+msgid "Loading…"
+msgstr ""
+
+#: assets/admin.js:435
+msgid "You have unsaved changes."
+msgstr ""
+
+#: assets/admin.js:454
+msgid "Saved."
+msgstr ""
+
+#. translators: %s: the name of the announcement that was copied
+#: assets/admin.js:499
+#, js-format
+msgid "%s (copy)"
+msgstr ""
+
+#. translators: %s: the name of an announcement
+#: assets/admin.js:505
+#, js-format
+msgid "Delete “%s”? This cannot be undone."
+msgstr ""
+
+#: assets/admin.js:512
+msgid "Leave without saving your changes?"
+msgstr ""
